@@ -1,31 +1,30 @@
-# DeepThinkJo
+# Hi, I'm Seunghwan Jo 👋
 
-Think Deeply — understand problems precisely and design intentional solutions.
+Computer Science and Engineering undergraduate at **Sungkyunkwan University**, aiming to work in **AI/ML engineering and research**.
 
----
+## 🔬 Research Interests
+Computer Vision · Video Understanding · Robotics and Perception · Model Compression
 
-## Focus
-AI Engineering  
-Machine Learning Fundamentals  
-Mathematics for Intelligent Systems  
+## 🛠 Featured Project
+### [JoMLP](https://github.com/DeepThinkJo/mlp-library): Multilayer Perceptron Library
+An MLP built from scratch in NumPy.
 
----
+- Forward and backpropagation, optimizers, training and inference
+- **96.96%** test accuracy on MNIST
+- Verified against PyTorch: **528 / 548** checks passed (all 20 mismatches in NAG updates)
+- Training speed benchmarked against PyTorch on CPU and GPU
 
-## Education
-Department of Data Science, Sejong University, Korea  
-2023.03 – 2024.12  
+## 📊 Other Work
+**Entertainment News Sentiment and Stock Market Analysis** (team project, 2024)
+🏆 1st Place, SAI (Sejong Artificial Intelligence) Team Project Competition
 
-Department of Software, Sungkyunkwan University, Korea  
-2025.03 – Present (on military leave)
+## 🧰 Skills
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
 
----
-
-## Work
-DeepThinkJo Notes  
-Notion → GitHub Sync System  
-
----
-
-## Philosophy
-Think Deeply.  
-Define the goal. Understand the problem. Design the plan. Build with intention.
+## 📫 Contact
+[Email](mailto:deepthinkjo@gmail.com) · [Blog](https://DeepThinkJo.github.io)
